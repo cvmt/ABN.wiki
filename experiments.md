@@ -8,7 +8,14 @@ CIFAR-10 Model|Best Precision|bn type|batch size
 1001 layer bottleneck|94.9%|bn|128
 28-10 wide|95%|bn|128
 
-
+CIFAR-100 Model|Best Precision|Steps
+---------------|--------------|-----
+32 layer|68.1%|~45k
+110 layer|71.3%|~60k
+164 layer bottleneck|75.7%|~50k
+1001 layer bottleneck|78.2%|~70k
+28-10 wide|78.3%|~70k
+16-4* wide|
 
 Comparision
 
@@ -16,3 +23,8 @@ CIFAR-10 Model|Best Precision|bn type|batch size
 --------------|--------------|------|------
 16-4* wide|93.6%|bn|128
 16-4* wide|92.7%|bn|16
+
+CIFAR-100 Model|Best Precision|bn type|batch size
+--------------|--------------|------|------
+16-4* wide||bn|128
+16-4* wide|71.1%|bn|16
