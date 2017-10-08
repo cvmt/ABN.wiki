@@ -28,3 +28,9 @@ CIFAR-100 Model|Best Precision|bn type|batch size
 --------------|--------------|------|------
 16-2* wide||bn|128
 16-2* wide|71.1%|bn|16
+
+
+
+CIFAR-10 Model|Best Precision|bn type|batch size
+--------------|--------------|------|------
+16-2* wide|90.1%|average_bn|32
